@@ -1,4 +1,4 @@
-<img width="1431" height="612" alt="image" src="https://github.com/user-attachments/assets/b8da740c-3d43-401c-bb44-bd7eeb1f04db" />
+<img width="430" height="595" alt="Screenshot 2026-12-08 173827" src="https://github.com/user-attachments/assets/3fff45ce-5b83-40f5-8a6a-41ddc562ab89" />
 
 
 IT student and software developer focused on building structured, reliable systems and crafting original fiction.
