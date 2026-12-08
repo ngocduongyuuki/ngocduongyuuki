@@ -1,4 +1,4 @@
-![Uploading Gemini_Generated_Image_9j509h9j509h9j50.png…]()
+<img width="2986" height="1280" alt="Gemini_Generated_Image_9j509h9j509h9j50" src="https://github.com/user-attachments/assets/15c3e598-229a-4411-be13-155697ad4391" />
 
 
 IT student and software developer focused on building structured, reliable systems and crafting original fiction.
