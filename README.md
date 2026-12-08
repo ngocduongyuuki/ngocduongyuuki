@@ -3,9 +3,6 @@
 > *"Code by day, write stories by night."*
 
 ---
-# Ngoc Duong (Yuuki)
-
-> *"Code by day, write stories by night."*
 
 IT student and software developer focused on building structured, reliable systems and crafting original fiction.
 
