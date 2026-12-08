@@ -1,8 +1,5 @@
-# Hi, I'm Yuuki! ✨
+<img width="1431" height="612" alt="image" src="https://github.com/user-attachments/assets/b8da740c-3d43-401c-bb44-bd7eeb1f04db" />
 
-> *"Code by day, write stories by night."*
-
----
 
 IT student and software developer focused on building structured, reliable systems and crafting original fiction.
 
@@ -30,6 +27,5 @@ IT student and software developer focused on building structured, reliable syste
 
 * **Email:** [Ngocnhu123dmx@gmail.com](mailto:Ngocnhu123dmx@gmail.com)
 * **Facebook:** [facebook.com/NgocDuong0801](https://www.facebook.com/NgocDuong0801)
-<img width="1913" height="822" alt="Futuristic Developer Portfolio Banner" src="https://github.com/user-attachments/assets/ee28cc6d-1c8f-4939-91f4-cfb96e0ff9d5" />
 
 
