@@ -1,4 +1,4 @@
-<img width="430" height="595" alt="Screenshot 2026-12-08 173827" src="https://github.com/user-attachments/assets/3fff45ce-5b83-40f5-8a6a-41ddc562ab89" />
+![Uploading Gemini_Generated_Image_9j509h9j509h9j50.png…]()
 
 
 IT student and software developer focused on building structured, reliable systems and crafting original fiction.
