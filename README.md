@@ -30,5 +30,6 @@ IT student and software developer focused on building structured, reliable syste
 
 * **Email:** [Ngocnhu123dmx@gmail.com](mailto:Ngocnhu123dmx@gmail.com)
 * **Facebook:** [facebook.com/NgocDuong0801](https://www.facebook.com/NgocDuong0801)
-<img width="2986" height="1280" alt="Gemini_Generated_Image_ie97ckie97ckie97" src="https://github.com/user-attachments/assets/234c6466-55b5-48ce-92e4-ee95556e6435" />
+<img width="1913" height="822" alt="Futuristic Developer Portfolio Banner" src="https://github.com/user-attachments/assets/ee28cc6d-1c8f-4939-91f4-cfb96e0ff9d5" />
+
 
