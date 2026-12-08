@@ -3,32 +3,35 @@
 > *"Code by day, write stories by night."*
 
 ---
+# Ngoc Duong (Yuuki)
 
-### 💻 About Me
+> *"Code by day, write stories by night."*
 
-| Attribute | Details |
-| --- | --- |
-| **🎓 Role** | IT Student & Developer |
-| **🛠️ Tech Stack** | `C#` · `C++`· `Java` · `JavaScript` · `Python` · `SQL` |
-| **⚡ Current Focus** | Building things, breaking things, and learning along the way |
-| **✍️ Side Quest** | Crafting fictional worlds |
-| **🎧 On Repeat** | Lofi beats, random ideas, and the exact same song on loop |
-| **🐛 Debugging** | *"If it works, don't touch it."* |
-| **🌙 Status** | One commit at a time |
+IT student and software developer focused on building structured, reliable systems and crafting original fiction.
 
 ---
 
-### 🌱 Core Interests
+### Overview
 
-* **💻** Software Engineering & System Architecture
-* **📱** Android App Development
-* **🌐** Full-Stack Web Development
-* **✍️** Creative Writing & Narrative Design
-* **🎵** Music & Audio Aesthetics
+* **Role:** Information Technology Student & Software Developer
+* **Tech Stack:** `C#` · `C++` · `Java` · `JavaScript` · `Python` · `SQL`
+* **Current Focus:** Software architecture, full-stack web systems, and continuous iteration
+* **Creative Pursuits:** Speculative fiction and narrative world-building
 
 ---
 
-### 📬 Let's Connect
+### Areas of Interest
 
-* 📧 **Email:** [Ngocnhu123dmx@gmail.com](https://www.google.com/search?q=mailto%3ANgocnhu123dmx%40gmail.com)
-* 🌐 **Facebook:** [fb.com/NgocDuong0801](https://www.facebook.com/NgocDuong0801)
+* Software Engineering & System Architecture
+* Full-Stack Web Development
+* Android Application Development
+* Creative Writing & Narrative Design
+
+---
+
+### Contact
+
+* **Email:** [Ngocnhu123dmx@gmail.com](mailto:Ngocnhu123dmx@gmail.com)
+* **Facebook:** [facebook.com/NgocDuong0801](https://www.facebook.com/NgocDuong0801)
+<img width="2986" height="1280" alt="Gemini_Generated_Image_ie97ckie97ckie97" src="https://github.com/user-attachments/assets/234c6466-55b5-48ce-92e4-ee95556e6435" />
+
